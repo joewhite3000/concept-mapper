@@ -1,0 +1,185 @@
+/* Concept Mapper Styles */
+
+.concept-map-container {
+	padding: 16px;
+	height: 100%;
+	overflow-y: auto;
+}
+
+.concept-map-header {
+	margin-bottom: 20px;
+	border-bottom: 1px solid var(--divider-color);
+	padding-bottom: 12px;
+}
+
+.concept-map-header h2 {
+	margin: 0 0 8px 0;
+	font-size: 1.3em;
+}
+
+.concept-map-header p {
+	margin: 0;
+	color: var(--text-muted);
+	font-size: 0.9em;
+}
+
+.concept-map-filters {
+	margin-bottom: 16px;
+}
+
+.concept-map-filter-input {
+	width: 100%;
+	padding: 8px 12px;
+	border: 1px solid var(--input-border-color);
+	border-radius: 4px;
+	background-color: var(--input-background-color);
+	color: var(--text-normal);
+	font-size: 0.95em;
+}
+
+.concept-map-filter-input:focus {
+	outline: none;
+	border-color: var(--interactive-accent);
+	box-shadow: 0 0 0 2px var(--interactive-accent-rgb, rgba(76, 175, 80, 0.1));
+}
+
+.concept-map-list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.concept-map-empty {
+	text-align: center;
+	padding: 40px 20px;
+	color: var(--text-muted);
+}
+
+.concept-item {
+	border: 1px solid var(--divider-color);
+	border-radius: 6px;
+	padding: 12px;
+	background-color: var(--background-secondary);
+	transition: border-color 0.2s;
+}
+
+.concept-item:hover {
+	border-color: var(--interactive-accent);
+}
+
+.concept-item-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 10px;
+	font-weight: 500;
+}
+
+.concept-name {
+	color: var(--text-normal);
+	font-size: 0.95em;
+}
+
+.concept-frequency {
+	display: inline-block;
+	background-color: var(--interactive-accent);
+	color: white;
+	padding: 2px 8px;
+	border-radius: 12px;
+	font-size: 0.8em;
+	font-weight: 600;
+}
+
+.concept-related {
+	margin-top: 10px;
+	padding-top: 10px;
+	border-top: 1px solid var(--divider-color);
+}
+
+.concept-related-label {
+	font-size: 0.85em;
+	color: var(--text-muted);
+	margin-bottom: 6px;
+	font-weight: 500;
+}
+
+.concept-related-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.concept-related-list li {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	font-size: 0.85em;
+	padding: 4px 6px;
+	border-radius: 3px;
+	background-color: var(--background-tertiary);
+}
+
+.concept-link {
+	color: var(--interactive-accent);
+	text-decoration: none;
+	cursor: pointer;
+	transition: color 0.2s;
+}
+
+.concept-link:hover {
+	text-decoration: underline;
+}
+
+.connection-strength {
+	color: var(--text-muted);
+	font-size: 0.8em;
+}
+
+.concept-files {
+	margin-top: 10px;
+	padding-top: 10px;
+	border-top: 1px solid var(--divider-color);
+}
+
+.concept-files-label {
+	font-size: 0.85em;
+	color: var(--text-muted);
+	margin-bottom: 6px;
+	font-weight: 500;
+}
+
+.concept-files-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.concept-files-list li {
+	font-size: 0.85em;
+	padding: 4px 6px;
+	border-radius: 3px;
+	background-color: var(--background-tertiary);
+}
+
+.file-link {
+	color: var(--interactive-accent);
+	text-decoration: none;
+	cursor: pointer;
+	transition: color 0.2s;
+}
+
+.file-link:hover {
+	text-decoration: underline;
+}
+
+.concept-files-more {
+	color: var(--text-muted);
+	font-size: 0.8em;
+	padding: 4px 6px !important;
+}

@@ -1,0 +1,11 @@
+{
+  "id": "concept-mapper",
+  "name": "Concept Mapper",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Create connections between key concepts and their uses throughout subjects",
+  "author": "Concept Mapper Team",
+  "authorUrl": "https://obsidian.md",
+  "fundingUrl": "https://obsidian.md/pricing",
+  "isDesktopOnly": false
+}
